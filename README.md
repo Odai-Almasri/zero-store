@@ -1,6 +1,6 @@
 # Zero Store - Modern React E-commerce Website
 
-A beautiful, modern e-commerce website built with React.js, featuring a complete shopping experience with product browsing, cart management, and contact forms.
+A demo online store built with React: browse products, filter them by category and manage a shopping cart. There is no payment or backend.
 
 ## 🚀 Features
 
@@ -8,7 +8,7 @@ A beautiful, modern e-commerce website built with React.js, featuring a complete
 - **Shopping Cart**: Full cart functionality with localStorage persistence
 - **Product Filtering**: Filter products by category (Electronics, Clothing, Books, Accessories)
 - **Responsive Design**: Mobile-first design that works on all devices
-- **Contact Form**: Fully functional contact form with validation
+- **Contact Form**: Contact form with validation (demo: it shows a confirmation and does not send a message)
 - **About Page**: Informative about page with store details
 - **Context API**: State management using React Context for cart
 
@@ -21,9 +21,10 @@ A beautiful, modern e-commerce website built with React.js, featuring a complete
 
 ## 🛠️ Installation
 
-1. **Clone or navigate to the project directory:**
+1. **Clone the project:**
    ```bash
-   cd /Users/odaialmasri/Shefo-Web-Site
+   git clone https://github.com/Odai-Almasri/zero-store.git
+   cd zero-store
    ```
 
 2. **Install dependencies:**
@@ -70,7 +71,7 @@ zero-store/
 ## 🎯 Available Scripts
 
 - `npm start` - Runs the app in development mode
-- `npm build` - Builds the app for production
+- `npm run build` - Builds the app for production
 - `npm test` - Launches the test runner
 
 ## ✨ Key Features
@@ -84,7 +85,6 @@ zero-store/
 ### Product Management
 - 12+ products across 4 categories
 - Category filtering
-- Product search ready (can be extended)
 
 ### Pages
 - **Home**: Product listings with hero section
@@ -112,6 +112,8 @@ The website is fully responsive and optimized for:
 - Tablet (768px - 1199px)
 - Mobile (< 768px)
 
+The HTML, CSS and JavaScript files in the root folder (`index.html`, `about.html`, `contact.html`, `script.js`, `contact.js`, `styles.css`) are the earlier version without React.
+
 ## 🔧 Customization
 
 ### Adding Products
@@ -133,7 +135,7 @@ This project is open source and available for personal and commercial use.
 
 ## 👨‍💻 Author
 
-Zero Store Development Team
+[Odai Almasri](https://github.com/Odai-Almasri)
 
 ---
 
